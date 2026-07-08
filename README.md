@@ -33,10 +33,6 @@ Entity
 MySQL Database
 ```
 
-## Screenshots
-
-(Add screenshots here after pushing the project.)
-
 ## How to Run
 
 1. Clone the repository.
